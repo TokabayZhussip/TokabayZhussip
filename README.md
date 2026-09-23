@@ -1,7 +1,7 @@
 # Hi, I'm Tokabay Zhussip 👋
  
 PhD student in Computer Science at **L.N. Gumilyov Eurasian National University** (Astana, Kazakhstan).
-Supervisor: Prof. ___
+Supervisor: Prof. Lamasheva Zh.B.
  
 ## 🔬 Research interests
 - Natural language processing for low-resource languages
