@@ -9,7 +9,7 @@ Supervisor: Prof. Lamasheva Zh.B.
 - Machine learning reproducibility
  
 ## 📄 Selected publications
-- Zhussip T., et al. (2025). *Title of the paper*. Journal Name. https://doi.org/...
+- Zhussip T., et al. (2025). *Title of the paper*. Journal Name. https://doi.org/10.3390/info17070619
 - ...
  
 ## 🛠 Tools & methods
